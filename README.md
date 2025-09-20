@@ -1,0 +1,1 @@
+O projeto de integração será realizado para aprender a utilizar git e github
